@@ -1,0 +1,14 @@
+# Lower bounds are the lowest versions the full test suite passed with (Python 3.12, uv --resolution lowest-direct);
+# the newest versions were tested on Python 3.12 and 3.13. Ranges stop at the next major release.
+# google-genai >= 1.51: first release with thinking_level. pymupdf >= 2.0: older releases detect table captions and
+# equations differently. numpy >= 2.0: current pyarrow (used by Streamlit tables) fails at runtime
+# with NumPy 1.x, and pip cannot see that; faiss-cpu >= 1.9 is the first build for NumPy 2. pytesseract >= 0.3.13: no pkgutil.find_loader.
+streamlit>=1.50,<2
+google-genai>=1.51,<4
+faiss-cpu>=1.9,<2
+pymupdf>=2.0,<3
+python-dotenv>=1.0,<2
+numpy>=2.0,<3
+pytesseract>=0.3.13,<1
+Pillow>=10.0,<13
+charset-normalizer>=3.3,<4

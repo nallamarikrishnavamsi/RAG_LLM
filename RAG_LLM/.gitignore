@@ -1,0 +1,29 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment files
+.env
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+# Streamlit session / cache data
+.streamlit/
+
+# Saved data and indexes
+data/*.faiss
+data/*.pkl
+data/*.json
+!data/.gitkeep
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+
+data/index/
