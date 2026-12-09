@@ -2,7 +2,7 @@
 
 A multimodal, multi-document Retrieval-Augmented Generation (RAG) learning assistant built with Python, Streamlit, the Google Gemini API and FAISS, without a RAG framework (no LangChain or LlamaIndex).
 
-Upload PDFs, text files and lecture recordings. Ask questions about them in a conversation, and get answers grounded in the documents with `[S1]`-style source citations. You can also generate summaries, core topics and multiple-choice quizzes.
+Upload PDFs, text files and lecture recordings. Ask questions about them in a conversation, and get answers grounded in the documents with citations. You can also generate summaries, core topics and multiple-choice quizzes.
 
 ---
 
